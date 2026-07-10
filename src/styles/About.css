@@ -1,0 +1,13 @@
+.about-container {
+  text-align: center;
+  background-color: hsl(36, 71%, 75%);
+}
+
+.about-full {
+  width: 95%;          /* image scales to 95% of container width */
+  height: auto;        /* keeps aspect ratio */
+  display: block;      /* removes inline spacing */
+  margin: 0 auto;      /* centers horizontally */
+  padding: 2%;         /* optional: adds breathing space inside */
+}
+

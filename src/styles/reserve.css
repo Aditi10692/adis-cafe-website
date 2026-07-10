@@ -1,0 +1,90 @@
+.reserve-page {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(40, 28, 22, 0.65),
+      rgba(40, 28, 22, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px;
+}
+
+.reserve-card {
+  width: 100%;
+  max-width: 600px;
+
+  background: rgba(255, 250, 244, 0.95);
+
+  padding: 50px;
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.reserve-card h1 {
+  color: #4a2f21;
+
+  font-size: 3rem;
+
+  margin-bottom: 15px;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+.reserve-card p {
+  color: #6d5647;
+
+  margin-bottom: 30px;
+}
+
+.reserve-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reserve-card input {
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #fff;
+
+  font-size: 1rem;
+}
+
+.reserve-card button {
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 40px;
+
+  background: #7a5230;
+
+  color: white;
+
+  font-size: 1rem;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.reserve-card button:hover {
+  background: #5c3c24;
+}

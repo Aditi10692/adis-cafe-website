@@ -1,0 +1,46 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px 0;
+
+  z-index: 1000;
+
+  background: transparent;
+}
+
+.header nav {
+  display: flex;
+  gap: 60px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #f5e6d3;
+
+  font-size: 1.2rem;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.header nav a:hover {
+  color: #d8b08c;
+}
+
+@media (max-width: 768px) {
+  .header nav {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .header nav a {
+    font-size: 1rem;
+  }
+}

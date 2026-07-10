@@ -1,0 +1,75 @@
+.dashboard {
+  min-height: 100vh;
+
+  background: linear-gradient(
+    135deg,
+    #ca8121,
+    #efe6d8
+  );
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 40px;
+}
+
+.dashboard h1 {
+  font-size: 4rem;
+
+  color: #2f5978;
+
+  margin-bottom: 15px;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+.dashboard p {
+  color: #7a5230;
+
+  font-size: 1.2rem;
+
+  margin-bottom: 50px;
+}
+
+.dashboard-cards {
+  display: flex;
+
+  gap: 40px;
+
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
+
+.dashboard-card {
+  width: 280px;
+
+  padding: 40px;
+
+  text-decoration: none;
+
+  background: #fffaf4;
+
+  color: #2f5978;
+
+  font-size: 1.3rem;
+
+  font-weight: 600;
+
+  border-radius: 25px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+
+  background: #f4ede4;
+}
